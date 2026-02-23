@@ -81,9 +81,6 @@ console.log(frutas[0]); // acessar o primeiro elemento do array
 console.log(frutas.length); // verificar o tamanho do array 
 
 
-
-
-
 // calcuadora
 let num1 = 10;
 let num2 = 5;
@@ -104,3 +101,9 @@ if (operador === "+") {
 }
 
 console.log("Resultado:", resultado);
+
+// Calculadora de IMC
+let peso = 70; // em kg
+let altura = 1.75; // em metros
+let imc = peso / (altura * altura);
+console.log("IMC:", imc.toFixed(2)); // arredondar para 2 casas decimais
